@@ -56,6 +56,13 @@ from ephys.catgt import run_catgt
 run_catgt(path)
 ```
 
+### ephys.spikeglx
+- read_analog(filename, dtype, channel_idx, sample_range)
+- read_digital(filename, dtype)
+- plot_analog(filename, channel_idx, initial_sample_range)
+- read_meta(filename)
+- plot_chanmap(filename)
+
 ### ephys.ks
 - run_ks4(path=None, settings=None)
 ```python
@@ -64,4 +71,6 @@ run_ks4(path)
 ```
 
 - Kilosort(path=None)
-
+    - Kilosort.load_meta
+    - Kilosort.load_meta
+    - Kilosort.load_meta
